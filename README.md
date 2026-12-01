@@ -43,6 +43,7 @@ Run `/setup-darikletter-skills`. It asks which issue tracker you use, which tria
 - **[to-spec](./skills/engineering/to-spec/SKILL.md)**: Turn the current conversation into a spec and publish it to the issue tracker.
 - **[to-tickets](./skills/engineering/to-tickets/SKILL.md)**: Break a plan or spec into tracer-bullet tickets with blocking edges.
 - **[implement](./skills/engineering/implement/SKILL.md)**: Build the work in a spec or tickets, driving `tdd` and closing out with `code-review`.
+- **[implement-afk](./skills/engineering/implement-afk/SKILL.md)**: Implement a spec or tickets on a new branch and open a pull request at the end.
 - **[triage](./skills/engineering/triage/SKILL.md)**: Move issues through a state machine of triage roles and write agent-ready briefs.
 - **[setup-darikletter-skills](./skills/engineering/setup-darikletter-skills/SKILL.md)**: Configure a repo for these skills (issue tracker, triage labels, domain docs).
 
