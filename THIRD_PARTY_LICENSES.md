@@ -5,7 +5,7 @@ This collection includes work by other authors. Each source is listed below with
 ## mattpocock/skills
 
 - Source: https://github.com/mattpocock/skills
-- Forked from: version 1.3.1
+- Forked from: version 1.3.1; `implement-spec`, `research` and `retro` taken later from commit 9169c92
 - License: MIT
 - Used in: every skill under `skills/` that carries a `Based on mattpocock/skills` line
 

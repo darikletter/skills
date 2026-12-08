@@ -27,9 +27,10 @@ Run `/setup-darikletter-skills`. It asks which issue tracker you use, which tria
 
 1. **Align**: `/grill-with-docs` (or `/grill-me` for non-code topics)
 2. **Plan**: `/to-spec`, then `/to-tickets`
-3. **Build**: `/implement`, which drives `tdd` and finishes with `code-review`
+3. **Build**: `/implement`, which drives `tdd` and finishes with `code-review` (or `/implement-spec` for a whole spec)
 4. **Fix**: `diagnosing-bugs`
 5. **Ship**: `pr`
+6. **Improve**: `/retro`
 
 ## Reference
 
@@ -44,6 +45,8 @@ Run `/setup-darikletter-skills`. It asks which issue tracker you use, which tria
 - **[to-tickets](./skills/engineering/to-tickets/SKILL.md)**: Break a plan or spec into tracer-bullet tickets with blocking edges.
 - **[implement](./skills/engineering/implement/SKILL.md)**: Build the work in a spec or tickets, driving `tdd` and closing out with `code-review`.
 - **[implement-afk](./skills/engineering/implement-afk/SKILL.md)**: Implement a spec or tickets on a new branch and open a pull request at the end.
+- **[implement-spec](./skills/engineering/implement-spec/SKILL.md)**: Implement a whole spec's ticket graph on one integration branch, fanning tickets out to parallel subagents.
+- **[retro](./skills/engineering/retro/SKILL.md)**: Run a retrospective on a coding session and suggest improvements to the agent's environment.
 - **[triage](./skills/engineering/triage/SKILL.md)**: Move issues through a state machine of triage roles and write agent-ready briefs.
 - **[setup-darikletter-skills](./skills/engineering/setup-darikletter-skills/SKILL.md)**: Configure a repo for these skills (issue tracker, triage labels, domain docs).
 
@@ -56,6 +59,7 @@ Run `/setup-darikletter-skills`. It asks which issue tracker you use, which tria
 - **[diagnosing-bugs](./skills/engineering/diagnosing-bugs/SKILL.md)**: Disciplined diagnosis loop for hard bugs and performance regressions.
 - **[prototype](./skills/engineering/prototype/SKILL.md)**: Build a throwaway prototype to answer a design question.
 - **[pr](./skills/engineering/pr/SKILL.md)**: The shape a pull request body should take.
+- **[research](./skills/engineering/research/SKILL.md)**: Research a question against primary sources in a background agent and save cited findings to the repo.
 
 ### Productivity
 
