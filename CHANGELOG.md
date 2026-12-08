@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0](https://github.com/darikletter/skills/compare/v0.2.0...v0.3.0) (2026-12-08)
+
+
+### Features
+
+* add implement-spec, research and retro skills ([b23ff08](https://github.com/darikletter/skills/commit/b23ff081a0f1341a37069fbf48b6ef2e086e5f2f))
+* add implement-spec, research and retro skills ([8f39b96](https://github.com/darikletter/skills/commit/8f39b9687ca5a5b898d27f0472dcffed691c12e0))
+
 ## [0.2.0](https://github.com/darikletter/skills/compare/v0.1.0...v0.2.0) (2026-12-01)
 
 

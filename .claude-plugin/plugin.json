@@ -1,6 +1,6 @@
 {
   "name": "darikletter",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Darius Kletter's agent skills: grilling, spec and ticket flows, TDD, code review, domain modelling, triage and more. Based on mattpocock/skills.",
   "author": {
     "name": "Darius Kletter",
